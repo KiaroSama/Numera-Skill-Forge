@@ -4,7 +4,7 @@ COPY input/ /input/
 RUN cargo vendor --locked /vendor > /cargo-config.toml && \
     cargo build --locked --release -p forge-ci-input
 
-FROM mcr.microsoft.com/playwright:v1.64.0-noble@sha256:06a9939e57531807f8d5fd76ce44b53165ffb7d7501d87ab10e285c20b1e971f
+FROM mcr.microsoft.com/playwright:v1.66.0-noble@sha256:34fd38488e4367bb217f88795119f8f07eb2822ee8684d7f24d3430945319bbe
 ARG SOURCE_REVISION
 ARG MANIFEST_DIGEST
 LABEL numera.forge.input.manifest=$MANIFEST_DIGEST
